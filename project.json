@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "变量和类型",
+  "description": "在本节中，您将学习如何将数字、文本等存储在计算机内存中，然后能够按名称调用它们。此外，您将学习如何在Python中处理文本。",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "变量和类型",
-  "description": "在本节中，您将学习如何将数字、文本等存储在计算机内存中，然后能够按名称调用它们。此外，您将学习如何在Python中处理文本。"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/qRbg-033apr9t3FVojViy.webp.png"
 }
