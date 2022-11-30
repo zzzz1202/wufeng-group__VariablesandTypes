@@ -22,7 +22,7 @@ $schema: Dialog
 
   人物列表:
     - 姓名: 吴枫  # git 演示的注释
-      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg #我也在这里修改了内容，即将就会发生冲突
                
     
   内容:
