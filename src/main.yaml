@@ -21,9 +21,9 @@ $schema: Dialog
       等级: 2
 
   人物列表:
-    - 姓名: 吴枫  #第一个人物昵称
+    - 姓名: 吴枫  
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
-                #图片可以通过上方工具栏的图片功能上传
+               
     
   内容:
     - 大纲:
