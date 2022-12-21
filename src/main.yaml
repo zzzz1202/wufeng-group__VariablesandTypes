@@ -52,12 +52,14 @@ $schema: Dialog
               print(pi) # 将输出 3.14
               print(a) # 将输出 2 
               ```
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           #把计算结果绑定到 result 变量上
           result = 500 + 20
           #用 print 输出结果
           print("500 + 20 的 计算结果是：", result )
+
 
     - 旁白: 小tips：在Python中逗号通常用来分割一些相同类型的元素
     - 发言:
@@ -76,13 +78,15 @@ $schema: Dialog
         名词解释: 
           - 名词: 章节
             解释: 章节的英文是 chapter
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
             # 初始章节 设置为 1  
             chapter = 1
             # 让 chapter 等于 chapter 加 1 
             _______
             print(chapter)
+
 
 
     - 发言:
@@ -153,11 +157,13 @@ $schema: Dialog
         名词解释:
           - 名词: 价格
             解释: 价格的英文是 **price**
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           price = ___
           price = ___ * ____
           print(price)
+
     - 撒花: 
     - 大纲:
         标题: 数据类型
@@ -190,15 +196,17 @@ $schema: Dialog
             print("变量 days 的类型是：", type(days))
             print("变量 sec_in_hour 的类型是：",type(sec_in_hour))
             ```
-
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 变量
           days = 126 / 6
           sec_in_hour = 60 * 60
           # 利用 print 打印出变量的类型
           print("变量 days 的类型是：", ____)
           print("变量 sec_in_hour 的类型是：",_____)
+
+
     - 问卷:
         标题: days 和 sec_in_hour 的变量类型分别是？
         类型: 单选
@@ -239,8 +247,9 @@ $schema: Dialog
             # 计算所需要的整天数(time_days)
             time_days = int(time_h / ____ ) + _____ A
             ```
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 总距离(dist)
           dist_km = 4245.9
 
@@ -253,6 +262,8 @@ $schema: Dialog
 
           # 计算所需要的整天数(time_days)
           time_days = int(time_h / ____ ) + _____ 
+
+
     - 大纲:
         标题: 浮点数和整数(float and int)
         等级: 2
@@ -293,12 +304,15 @@ $schema: Dialog
           - 在第一章节中，你已经学会了如何使用 print 来输出消息 "Hello World" 。这个消息就是一个 “字符串”。
           - 在 Python 中，字符串用来存储文本信息（当然，文本也可以是数字）
           - 注意，使用字符串存储文本时，必须要把它包含在 引号（单引号或双引号都可）中，换句话说，**包含在引号中的内容都是字符串**。
-    - 沙盒:
-        代码: |
+
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 举个例子，现在将 Python 保存在 变量 language (语言) 中
           language = 'Python'
           # 输出
           print(language)
+
     - 发言:
         谁: 吴枫
         说:
@@ -311,14 +325,16 @@ $schema: Dialog
             flag = '我接下来会用21天的时间，学会 Python 并应用在工作上！'
             print(name,'说：',flag)
             ```
-    - 沙盒:
-        代码: |
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 姓名(name)
           name = ___ 
           # 豪言壮语
           flag = ______
           # 打印
           print(name,'说：',flag)
+
     - 大纲:
         标题: 字符串连接
         等级: 2
@@ -337,8 +353,10 @@ $schema: Dialog
             # 最终的输出结果就是`吴小枫说：我接下来会用21天的时间，学会 Python 并应用在工作上！`
             ```
           - 此外，我们还可以用乘法 **\*** 来多次复制字符串，例如 flag * n ,就会复制 flag n 次。我们直接实操试一下。
-    - 沙盒:
-        代码: |
+  
+    - 内嵌沙盒:
+       类型: pc-normal
+       代码片段: |
           # 先练习串连字符串
           name = '吴小枫'
           flag = '我接下来会用21天的时间，学会 Python 并应用在工作上！'
@@ -346,6 +364,7 @@ $schema: Dialog
           print(flag)
           # 再练习把 flag 打印 3 次（重要的事情说 3遍）
           print(flag __ 3 )
+
     - 撒花: 
     - 发言:
         谁: 吴枫
